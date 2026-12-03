@@ -56,6 +56,7 @@ Manual testing supports early usability findings, not proof of recipe accuracy, 
 Recipe generation and substitutions may contain errors. Users should review ingredient labels, dietary compatibility, and food-safety information before cooking. The app should identify live AI output, prepared examples, and unverified grocery data accurately. Public repository files must not contain credentials, personal information, or API keys.
 
 
+
 Final Project AI-Use Update — December 2026
 
 ChatGPT was additionally used to assist with synthesizing existing project documentation, drafting the final Product Requirements Document and implementation and ethics reflection, and developing the elevator pitch and presentation slide. The final documentation draws on the existing prototype, checkpoint tests, and peer feedback. No new prototype functionality or testing was conducted for the final submission.
