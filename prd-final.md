@@ -1,6 +1,6 @@
 # CuisineIQ — Final Product Requirements Document
 
-**Joshua Toubia | ESTEEM Generative AI + Algorithmic Systems | December 3, 2026**
+**Joshua Toubia | ESTEEM Generative AI | December 3, 2026**
 
 **Submitted product:** [CuisineIQ checkpoint prototype](https://international-cooking-assistant.replit.app/)
 
