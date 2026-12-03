@@ -1,6 +1,6 @@
 # CuisineIQ — Implementation and Ethics Reflection
 
-**Joshua Toubia | ESTEEM Generative AI + Algorithmic Systems | December 3, 2026**
+**Joshua Toubia | ESTEEM Generative AI | December 3, 2026**
 
 ## Product judgment
 
