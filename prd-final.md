@@ -27,7 +27,7 @@ For example, a user can request Ethiopian Doro Wat for three people, dairy-free 
 
 | Feature | Status | Scope of the submitted prototype |
 | --- | --- | --- |
-| Dish entry, servings, dietary and heat preferences, ZIP code | Functional | Free-text dish entry and preference controls; ZIP codes can be entered and changed. |
+| Dish entry, servings, dietary and heat preferences, ZIP code | Functional, live AI | Free-text dish entry and preference controls; ZIP codes can be entered and changed, dish entered not from list of popular dishes is sourced with AI. |
 | Personalized recipe generation | Functional; live AI | Produces ingredients, quantities, and instructions for the requested dish and preferences. Broad accuracy across all dishes is not established. |
 | Dietary substitutions and user review | Functional with manual decisions | The system presents substitutions and requires a user decision in certain unresolved dietary conflicts. This is not comprehensive allergen verification. |
 | Pantry selection and remaining shopping list | Functional | Users mark ingredients they already have; the shopping list reflects the remaining items. |
