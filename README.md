@@ -60,3 +60,9 @@ CuisineIQ is a prototype. ZIP entry does not verify grocery-store stock, and sug
 | [`evaluation.md`](evaluation.md) | Seven test cases, results, consistency check, and evidence interpretation. |
 | [`ai-use-disclosure.md`](ai-use-disclosure.md) | AI tools, prompts, human judgment, implementation status, and verification. |
 | [`demo-script.md`](demo-script.md) | Optional narration guide; not a graded submission file. |
+
+## Final Project Documentation
+
+- [Final Product Requirements Document](prd-final.md)
+- [Implementation and Ethics Reflection](implementation-ethics.md)
+
